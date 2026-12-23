@@ -1,89 +1,39 @@
-<p align="center">
-  <img src="assets/Sketchware-Pro.png" style="width: 30%;" />
-</p>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"/>
+<title>TARGET MOD — Premium Prediction Panel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg1:#070b14; --bg2:#0d1424; --card:rgba(255,255,255,.06);
+  --gold1:#ffd76a; --gold2:#f0a500; --violet:#8b5cf6; --cyan:#22d3ee;
+  --green:#22c55e; --red:#ef4444; --text:#e8ecf4; --muted:#8b93a7;
+  --border:rgba(255,255,255,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:radial-gradient(1200px 800px at 80% -10%,#1b2340 0%,transparent 60%),radial-gradient(900px 700px at -10% 110%,#251b45 0%,transparent 55%),linear-gradient(160deg,var(--bg1),var(--bg2));color:var(--text);min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;background-image:linear-gradient(rgba(255,255,255,.4) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.4) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(circle at 50% 30%,#000 0%,transparent 75%)}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--gold2),var(--violet));border-radius:8px}
+::-webkit-scrollbar-track{background:transparent}
 
-# Sketchware Pro
-[![GitHub contributors](https://img.shields.io/github/contributors/Sketchware-Pro/Sketchware-Pro)](https://github.com/Sketchware-Pro/Sketchware-Pro/graphs/contributors)
-[![GitHub last commit](https://img.shields.io/github/last-commit/Sketchware-Pro/Sketchware-Pro)](https://github.com/Sketchware-Pro/Sketchware-Pro/commits/)
-[![Discord server stats](https://img.shields.io/discord/790686719753846785)](http://discord.gg/kq39yhT4rX)
-[![Total downloads](https://img.shields.io/github/downloads/Sketchware-Pro/Sketchware-Pro/total)](https://github.com/Sketchware-Pro/Sketchware-Pro/releases)
-[![Repository Size](https://img.shields.io/github/repo-size/Sketchware-Pro/Sketchware-Pro)](https://github.com/Sketchware-Pro/Sketchware-Pro)
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:500;display:flex;align-items:center;gap:14px;padding:12px 18px;background:rgba(7,11,20,.75);backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:42px;height:42px;border-radius:12px;background:conic-gradient(from 200deg,#ffd76a,#f0a500,#8b5cf6,#22d3ee,#ffd76a);display:flex;align-items:center;justify-content:center;box-shadow:0 0 22px rgba(240,165,0,.45);animation:logoGlow 3s ease-in-out infinite}
+@keyframes logoGlow{0%,100%{box-shadow:0 0 16px rgba(240,165,0,.35)}50%{box-shadow:0 0 34px rgba(139,92,246,.6)}}
+.logo-icon svg{width:24px;height:24px}
+.brand{font-family:'Orbitron',sans-serif;font-weight:900;font-size:19px;letter-spacing:2px;background:linear-gradient(90deg,#ffd76a,#fff,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{display:block;font-family:'Poppins';font-size:9px;letter-spacing:3px;color:var(--muted);font-weight:600}
+.live-chip{margin-left:auto;display:flex;align-items:center;gap:8px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);color:#4ade80;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#4ade80;animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.6)}70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.clock{font-family:'Orbitron';font-size:13px;color:var(--muted);letter-spacing:1px}
 
-Welcome to Sketchware Pro! Here you'll find the source code of many classes in Sketchware Pro and, most importantly, the place to contribute to Sketchware Pro.
-
-## Building the App
-To build the app, you must use Gradle. It's highly recommended to use Android Studio for the best experience.
-
-### Source Code Map
-
-| Class           | Role                                        |
-| --------------- | ------------------------------------------- |
-| `a.a.a.ProjectBuilder`      | Helper for compiling an entire project       |
-| `a.a.a.Ix`      | Responsible for generating AndroidManifest.xml |
-| `a.a.a.Jx`      | Generates source code of activities          |
-| `a.a.a.Lx`      | Generates source code of components, such as listeners, etc. |
-| `a.a.a.Ox`      | Responsible for generating XML files of layouts |
-| `a.a.a.qq`      | Registry of built-in libraries' dependencies |
-| `a.a.a.tq`      | Responsible for the compiling dialog's quizzes |
-| `a.a.a.yq`      | Organizes Sketchware projects' file paths    |
-
-> [!TIP]
-> You can also check the `mod` package, which contains the majority of contributors' changes.
-
-## Contributing
-
-If you'd like to contribute to Sketchware Pro, follow these steps:
-
-1. Fork this repository.
-2. Make changes in your forked repository.
-3. Test out those changes.
-4. Create a pull request in this repository.
-5. Your pull request will be reviewed by the repository members and merged if accepted.
-
-We welcome contributions focused on core stability, modern Android tooling, compiler updates, and visual block functionality. Please note that all contributions are thoroughly reviewed.
-
-> [!NOTE]
-> Generative AI, LLM coding assistants, and AI-agent integrations are strictly out of scope for Sketchware Pro and will not be accepted.
-
-### Commit Message
-
-When you make changes to one or more files, you need to commit those changes with a commit message adhering to [Conventional Commits](https://www.conventionalcommits.org/) (enforced by repository ruleset):
-
-- Use lowercase commit types with an optional scope: `<type>(<scope>): <subject>` or `<type>: <subject>`
-  - `feat:` for a feature or enhancement.
-  - `fix:` for a bug fix.
-  - `build:` for build system, Gradle, or dependency changes.
-  - `refactor:` for code refactoring without behavior change.
-  - `style:` for formatting, themes, or visual adjustments.
-  - `docs:` for documentation changes.
-  - `test:` for test changes.
-  - `ci:` for CI/CD workflow updates.
-  - `chore:` for tooling and maintenance.
-- Keep the commit message short, imperative, and descriptive.
-- Do not use emojis in the commit prefix, as pushes failing the conventional regex pattern will be rejected.
-
-Examples:
-- `feat(editor): speed up compiling with new technique`
-- `fix(runtime): fix crash during launch on certain devices`
-- `build(deps): bump androidx core dependencies`
-
-> [!IMPORTANT]
-> If you want to add new features that don't require editing other packages other than `pro.sketchware`, make your changes in `pro.sketchware` package, and respect the directories and files structure and names.
-
-## Thanks for Contributing
-
-Thank you for contributing to Sketchware Pro! Your contributions help keep Sketchware Pro alive. Each accepted contribution will be noted down in the "About Team" activity. We'll use your GitHub name and profile picture initially, but they can be changed, of course.
-
-## Discord
-
-Want to chat with us, discuss changes, or just hang out? We have a Discord server just for that.
-
-[![Join our Discord server!](https://img.shields.io/discord/790686719753846785?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/kq39yhT4rX)
-
-## Disclaimer
-
-This mod was not created for any harmful purposes, such as harming Sketchware; quite the opposite, actually. It was made to keep Sketchware alive by the community for the community. Please use it at your own discretion.
-
-We do NOT permit publishing Sketchware Pro as it is, or with modifications, on Play Store or on any other app store. Keep in mind that this project is still a mod. Unauthorized modding of apps is considered illegal and we discourage such behavior.
-
-We love Sketchware very much and are grateful to Sketchware's developers for creating such an amazing app. However, we haven't received updates for a long time. That's why we decided to keep Sketchware alive by creating this mod, and it's completely free. We don't demand any money :)
+/* ===== NAV ===== */
+nav{position:sticky;top:66px;z-index:490;display:flex;gap:8px;padding:10px 14px;overflow-x:auto;background:rgba(7,11,20,.6);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
